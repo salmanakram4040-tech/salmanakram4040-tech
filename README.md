@@ -1,16 +1,15 @@
-## Hi there 👋
+# Salman Akram | Dryon Desiccants 👋
 
-<!--
-**salmanakram4040-tech/salmanakram4040-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professional provider of high-quality **Desiccants**, specializing in **Silica Gel** and **Calcium Chloride moisture absorbers** to protect your goods from humidity and damage.
 
-Here are some ideas to get you started:
-[Dryon Desiccants](https://dryondesiccants.com/)
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌐 Connect With Us
+*   **Official Website:** [Dryon Desiccants](https://dryondesiccants.com/)
+*   **Social Media:** [Facebook](https://facebook.com)
+*   **Email:** salmanakram4040@gmail.com
+
+---
+### 🛠️ Industry Expertise
+- Moisture Control Solutions
+- Industrial Grade Silica Gel
+- Container Desiccants
+- Humidity Indicator Cards
